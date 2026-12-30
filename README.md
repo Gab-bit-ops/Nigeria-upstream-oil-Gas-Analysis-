@@ -275,15 +275,7 @@ Skills Demonstrated
 
 ---
 
-Dashboard Preview
-
-Add your final Power BI dashboard screenshot to the repository under "images/dashboard.png", then display it here:
-
-"Nigerian Upstream Oil and Gas Performance Dashboard" (images/dashboard.png)
-
----
-
-Author: Gabriel Samuel
+Author: Gabriel Ojodale Samuel
 Project: Nigerian Upstream Oil & Gas Performance Analysis
 Analysis Period: 2024–2025
 Tools: Excel | Power Query | Power BI
