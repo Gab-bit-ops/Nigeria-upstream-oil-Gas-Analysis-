@@ -1,46 +1,289 @@
-# Nigerian Upstream Oil & Gas Performance Dashboard(2024-2025)
+# Nigerian Upstream Oil & Gas Performance Analysis (2024–2025)
 
-An end-to-end analysis of Nigerian upstream oil & gas operations — cleaned in Excel with Power Query, validated with pivot tables, and visualized in an interactive Power BI dashboard.
+## Project Overview
 
-## Business Question
+The oil and gas industry depends on efficient production, reliable infrastructure and effective resource management. However, operational challenges such as pipeline outages, equipment-related downtime and gas flaring can affect production output, revenue generation and operational efficiency.
 
-> How can Nigerian upstream oil & gas operators improve production efficiency and revenue while minimizing operational downtime, production losses, operating costs, and gas flaring?
+This project examines upstream oil and gas operations using a synthetic dataset covering the 2024–2025 period. The analysis focuses on production performance, revenue distribution, operational downtime and gas flaring across selected operators and oil fields.
 
-**Supporting questions:**
-- Which operators and oil fields contribute the most to total crude oil production?
-- What operational issues are responsible for the highest downtime?
-- Which operators generate the highest estimated revenue?
-- Which operators produce the most gas?
+I used Microsoft Excel and Power Query for data preparation and Power BI to develop an interactive dashboard that presents the findings in an understandable format.
 
-## Tools
+The aim was to turn a disorganised dataset into meaningful information that could support operational monitoring and better decision-making.
 
-- **Microsoft Excel** — Power Query for data cleaning, PivotTables for KPI validation
-- **Power BI** — interactive dashboard and visualization
 
-## Process
+## Business Problem
 
-1. **Raw Data** — messy operator-level dataset, inconsistent naming and unstructured fields
-2. **Power Query Cleaning** — standardized fields and numeric types across operators and oil fields
-3. **Pivot Table Validation** — cross-checked KPI totals before visualizing
-4. **Power BI Dashboard** — built KPI cards and charts for production, operations, financial, and environmental performance
+Oil and gas operators need to understand how effectively they are producing and monetising their resources while managing operational challenges.
 
-#
-**Key metrics:** Total Oil Production (99.68M bbl) · Total Revenue (₦7.93bn) · Total Gas Production (175.63M Mscf) · Gas Flare Rate (7.62%)
+Some of the questions explored in this project include:
 
-## Key Insights
+- Which operators contribute the most to total oil and gas production?
+- Which oil fields record the highest production volumes?
+- Which operators generate the highest revenue within the dataset?
+- Which operational issues account for the greatest amount of downtime?
+- What proportion of produced gas is being flared instead of captured or utilised?
+- What operational improvements could help reduce downtime and improve production efficiency?
 
-- **Eni** leads oil production at 11.01M bbl, narrowly ahead of **NNPC** at 10.91M bbl
-- **Ogoniland** is the top-producing field (10.45M bbl); **Escravos** is lowest (6.70M bbl)
-- **Pipeline outages** account for 37% of all downtime — the single largest operational issue
-- **NNPC** generates the highest revenue (₦852.8M) despite Eni producing more oil, pointing to a stronger realized revenue mix
-- The **gas flare rate stands at 7.62%** — 13.39M of 175.63M Mscf produced is flared rather than captured
+## The overall business question was:
+
+How can upstream oil and gas operators improve production efficiency and revenue generation while reducing operational downtime and gas flaring?
+
+---
+
+Tools and Technologies
+
+Tool| Purpose
+Microsoft Excel| Initial data inspection and preparation
+Power Query| Data cleaning, transformation and standardisation
+Microsoft Power BI| Data modelling, KPI development and dashboard visualisation
+
+
+## Project Workflow
+
+1. Data Inspection and Preparation
+
+I started by examining the raw dataset to understand its structure, identify inconsistencies and determine which fields were relevant to the analysis.
+
+The dataset contained production, financial and operational information, including:
+
+- Operator and oil field
+- Production date
+- Oil production volume
+- Gas production volume
+- Gas flared volume
+- Oil price
+- Operating cost
+- Downtime hours
+- Operational status
+- Revenue
+
+2. Data Cleaning and Transformation Using Power Query
+
+I used Power Query in Excel to prepare the dataset for analysis.
+
+The cleaning process focused on:
+
+- Identifying and removing duplicate records.
+- Handling missing and inconsistent values.
+- Standardising operator and field names.
+- Correcting inconsistent date formats.
+- Converting numerical fields stored as text into appropriate numeric data types.
+- Standardising currency and other measurement fields.
+- Checking the consistency of production and financial columns.
+
+The purpose of this stage was to ensure that the dataset was structured properly before further analysis.
+
+3. Analysis and Dashboard Development in Power BI
+
+I connected the prepared data to Power BI and developed an interactive dashboard to examine production, financial and operational performance.
+
+The dashboard includes:
+
+Key Performance Indicators (KPIs)
+
+- Total Oil Production
+- Total Revenue
+- Total Gas Production
+- Gas Flare Rate
+
+Production Analysis
+
+- Oil Production by Operator
+- Oil Production by Field
+- Gas Production by Operator
+
+Financial Analysis
+
+- Revenue Generated by Operator
+
+Operational Analysis
+
+- Downtime Hours by Operational Status
+
+These visuals provide a consolidated view of production performance, revenue distribution and operational challenges.
+
+---
+
+Key Performance Indicators
+
+KPI| Dashboard Result| Explanation
+Total Oil Production| 100M bbl| Combined crude oil production across the dataset
+Total Revenue| ₦7.93bn| Total revenue represented in the dashboard
+Total Gas Production| 176M Mscf| Combined natural gas production
+Gas Flare Rate| 8%| Share of recorded gas production that was flared
+
+Figures are rounded as displayed on the dashboard. Revenue and currency conversion assumptions should be interpreted within the synthetic dataset.
+
+---
+
+## Key Findings and Business Insights
+
+1. NNPC Recorded the Highest Revenue Among the Operators
+
+The revenue comparison shows NNPC at the top of the operator revenue chart, ahead of the other operators represented in the dataset.
+
+An interesting observation is that the operator with the highest revenue does not necessarily have to be the operator with the highest oil production.
+
+This highlights the importance of looking beyond production volume when evaluating financial performance.
+
+Revenue can be influenced by several factors, including realised selling prices, production volumes sold, product mix, ownership or equity arrangements, contractual terms and operating conditions.
+
+Business implication: Operators should evaluate how effectively they convert production into revenue rather than relying on production volume alone.
+
+2. Pipeline Outages Are the Leading Contributor to Downtime
+
+The downtime analysis identifies pipeline outages as the largest contributor to accumulated downtime among the operational statuses in the dataset.
+
+Maintenance is another significant contributor, with approximately 3,419.90 recorded downtime hours.
+
+This suggests that infrastructure reliability is an important area to investigate when assessing operational interruptions.
+
+Pipeline-related disruptions can affect the movement of produced hydrocarbons, delay evacuation and limit the ability to maintain consistent production.
+
+Business implication: Improving pipeline reliability and monitoring recurring outage patterns could help reduce operational interruptions and protect production capacity.
+
+3. Oil Production Is Distributed Across Multiple Operators
+
+The oil production comparison shows that production is spread across several operators, with Eni recording the highest production in the displayed operator comparison.
+
+The difference between the leading operators is not so large that production performance should be evaluated using only the top position.
+
+It is also important to examine field-level performance to understand where production is concentrated and where additional operational investigation may be necessary.
+
+Business implication: Operators should monitor production performance at both operator and field levels to identify opportunities for improved recovery and operational efficiency.
+
+4. Gas Production Is Concentrated Among the Leading Operators
+
+The gas production chart compares the contributions of the operators, while the KPI summarises total gas production across the dataset at approximately 176 million Mscf.
+
+The comparison provides a view of how gas production is distributed among the operators.
+
+It also creates an opportunity to investigate whether the operators producing the most gas have sufficient infrastructure to capture, process and utilise that gas.
+
+Business implication: Gas production should be evaluated alongside gas utilisation and flaring performance to identify opportunities to reduce waste and improve resource value.
+
+5. Gas Flaring Remains an Operational and Environmental Concern
+
+The dashboard records a gas flare rate of approximately 8%.
+
+This means that, based on the dataset, approximately 8% of the recorded gas production was flared rather than captured for further use.
+
+Gas flaring represents a potential loss of a commercially useful resource and creates environmental concerns.
+
+Business implication: Improving gas capture, processing and utilisation infrastructure could reduce flaring while creating opportunities to generate additional value from produced gas.
+
+---
 
 ## Recommendations
 
-1. Prioritize pipeline integrity — targeted monitoring and preventive maintenance for the largest efficiency gain
-2. Study and replicate NNPC and Eni's operating practices across lower-performing operators
-3. Invest in gas capture infrastructure to reduce the 7.62% flare rate, starting with the highest-volume producers
-4. Reassess underperforming fields such as Escravos and Bonga for cost-effective recovery or reallocated investment
-5. Track revenue-per-barrel by operator, not just volume, to close monetization gaps
+Based on the findings, I recommend the following actions:
 
-*Prepared by Gabriel · Analysis period: 2024–2025*
+1. Strengthen Pipeline Integrity and Outage Management
+
+Pipeline outages emerged as the leading contributor to downtime in the analysis.
+
+Operators should prioritise regular pipeline inspections, preventive maintenance, corrosion monitoring, leak detection and timely repairs.
+
+They should also maintain a central record of pipeline incidents to identify recurring problem areas and determine which assets require urgent attention.
+
+The NUPRC should continue enforcing applicable upstream pipeline integrity requirements, while the NMDPRA should oversee relevant midstream and downstream pipeline infrastructure within its regulatory responsibilities.
+
+The objective should be to reduce avoidable outages, improve infrastructure reliability and minimise interruptions to production and evacuation.
+
+2. Investigate Revenue Performance and Identify Best Practices
+
+NNPC recorded the highest revenue in the operator comparison.
+
+Rather than assuming that its revenue performance is automatically the result of better policies, operators should investigate the factors behind the difference.
+
+A useful review would compare realised selling prices, volumes sold, product mix, contractual arrangements, production availability, ownership interests and operating costs.
+
+The objective is to identify which practices or commercial arrangements contribute to stronger revenue performance and determine whether they can be adapted by other operators.
+
+3. Invest in Gas Capture and Utilisation Infrastructure
+
+The dashboard records a gas flare rate of approximately 8%.
+
+Operators should explore opportunities to improve gas gathering, compression, processing, reinjection and connection to suitable gas utilisation infrastructure.
+
+Where economically viable, associated gas that would otherwise be flared can be captured and directed towards commercial use.
+
+Operators should also monitor gas production and flaring volumes regularly to identify assets with consistently high flare rates.
+
+This can help reduce avoidable gas losses, improve resource utilisation and support environmental performance.
+
+4. Improve Maintenance Planning and Equipment Reliability
+
+Maintenance accounts for a significant amount of accumulated downtime in the dataset.
+
+Operators should review maintenance records to distinguish planned maintenance from unplanned equipment failures.
+
+Preventive and condition-based maintenance can help identify potential equipment problems before they result in extended production interruptions.
+
+Maintenance performance should also be tracked using indicators such as average downtime per incident, equipment failure frequency and maintenance turnaround time.
+
+The aim is not to eliminate necessary maintenance but to reduce avoidable downtime and improve equipment availability.
+
+5. Introduce Consistent Production and Operational Performance Monitoring
+
+Operators should establish regular performance reviews that combine production, revenue, downtime and gas utilisation metrics.
+
+Monitoring should cover:
+
+- Oil and gas production by field and operator.
+- Revenue generated per barrel of oil produced.
+- Total downtime and downtime by operational cause.
+- Frequency and duration of pipeline outages.
+- Gas flare rate and gas utilisation.
+- Operating cost relative to production output.
+
+A consistent reporting process would help management identify performance changes early, investigate recurring issues and direct resources towards the areas with the greatest operational impact.
+
+---
+
+## Conclusion
+
+This project demonstrates how data preparation, analysis and visualisation can help explain production and operational performance in the upstream oil and gas sector.
+
+The analysis highlights several areas that deserve management attention, particularly pipeline-related downtime, differences in operator revenue performance, production distribution and gas flaring.
+
+One of the key lessons from this project is that production volume alone does not provide a complete picture of operational performance. Revenue generation, infrastructure reliability, maintenance efficiency and gas utilisation also matter.
+
+By bringing these indicators together in one Power BI dashboard, the project provides a clearer basis for identifying operational challenges and exploring practical improvement opportunities.
+
+---
+
+## Project Limitations
+
+- The dataset is synthetic and does not represent verified records from actual oil and gas operators.
+- The analysis covers the 2024–2025 period represented in the dataset.
+- Revenue comparisons depend on the financial assumptions and currency conversion applied during data preparation.
+- The dashboard identifies patterns and areas for further investigation; it does not independently establish the causes of operational or financial differences.
+- The displayed KPI values are rounded, so calculations should be validated using the underlying unrounded figures.
+
+---
+
+Skills Demonstrated
+
+- Data cleaning and transformation using Power Query.
+- Data preparation and validation in Microsoft Excel.
+- KPI development and data modelling in Power BI.
+- Operational and production performance analysis.
+- Financial and revenue comparison.
+- Data visualisation and business reporting.
+- Translating analytical findings into practical recommendations.
+
+---
+
+Dashboard Preview
+
+Add your final Power BI dashboard screenshot to the repository under "images/dashboard.png", then display it here:
+
+"Nigerian Upstream Oil and Gas Performance Dashboard" (images/dashboard.png)
+
+---
+
+Author: Gabriel Samuel
+Project: Nigerian Upstream Oil & Gas Performance Analysis
+Analysis Period: 2024–2025
+Tools: Excel | Power Query | Power BI
